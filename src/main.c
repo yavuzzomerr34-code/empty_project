@@ -1,6 +1,12 @@
 #include <zephyr/kernel.h>
+#include "app.h"
 
 int main(void)
 {
-        return 0;
+    app_init();
+
+    while (1)
+    {
+        k_sleep(K_SECONDS(1));
+    }
 }
