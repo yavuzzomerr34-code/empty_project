@@ -12,5 +12,5 @@ K_TIMER_DEFINE(my_timer, timer_handler, NULL);
 
 void timer_start(void)
 {
-    k_timer_start(&my_timer, K_SECONDS(1), K_SECONDS(1));
+    k_timer_start(&my_timer, K_MSEC(200), K_MSEC(200));
 }
